@@ -1,0 +1,56 @@
+CUSTOMER ANALYTICS REPORT - Q3 2024
+====================================
+
+Customer Base Overview
+----------------------
+Total active customers: 2,847
+Enterprise customers: 145
+Mid-market customers: 580
+SMB customers: 2,122
+
+Customer Retention
+------------------
+Q3 retention rate: 94.2%
+Churned customers: 168
+Churn revenue impact: $285,000
+Net revenue retention: 108%
+
+Customer Segmentation by Revenue
+--------------------------------
+Enterprise ($50K+/year): 145 customers, $3,200,000 ARR
+Mid-Market ($10K-$50K/year): 580 customers, $8,700,000 ARR  
+SMB (Under $10K/year): 2,122 customers, $6,100,000 ARR
+
+Customer Satisfaction Metrics
+-----------------------------
+Net Promoter Score (NPS): 52
+Customer Satisfaction Score (CSAT): 4.3/5
+Customer Effort Score (CES): 2.1/5 (lower is better)
+
+Support Ticket Analysis
+-----------------------
+Total tickets Q3: 4,280
+Average resolution time: 4.2 hours
+First contact resolution: 78%
+Escalation rate: 8%
+
+Top Customer Industries
+-----------------------
+1. Technology: 28% of revenue
+2. Financial Services: 22% of revenue
+3. Healthcare: 18% of revenue
+4. Retail: 15% of revenue
+5. Manufacturing: 10% of revenue
+6. Other: 7% of revenue
+
+Upsell and Cross-sell Performance
+---------------------------------
+Upsell revenue Q3: $680,000
+Cross-sell revenue Q3: $340,000
+Expansion rate: 24%
+
+At-Risk Accounts
+----------------
+Accounts flagged for intervention: 23
+Combined ARR at risk: $890,000
+Primary risk factors: low usage, support complaints, competitive pressure

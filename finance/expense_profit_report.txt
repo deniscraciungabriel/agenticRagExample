@@ -1,0 +1,84 @@
+FINANCIAL PERFORMANCE REPORT - Q3 2024
+=======================================
+
+Profit & Loss Summary
+---------------------
+Total Revenue: $4,200,000
+Cost of Goods Sold (COGS): $840,000
+Gross Profit: $3,360,000
+Gross Margin: 80%
+
+Operating Expenses: $3,050,000
+Operating Income: $310,000
+Operating Margin: 7.4%
+
+Net Income (after taxes): $232,500
+Net Profit Margin: 5.5%
+
+Expense Category Details
+------------------------
+Personnel Costs: $1,850,000 (60.7% of OpEx)
+  - Salaries & Wages: $1,480,000
+  - Benefits: $296,000
+  - Payroll Taxes: $74,000
+
+Facilities & Infrastructure: $320,000 (10.5% of OpEx)
+  - Office Rent: $180,000
+  - Utilities: $45,000
+  - Maintenance: $35,000
+  - Insurance: $60,000
+
+Technology & Software: $280,000 (9.2% of OpEx)
+  - Cloud Infrastructure: $165,000
+  - Software Subscriptions: $85,000
+  - Hardware: $30,000
+
+Marketing & Sales: $420,000 (13.8% of OpEx)
+Professional Services: $120,000 (3.9% of OpEx)
+Other Expenses: $60,000 (2.0% of OpEx)
+
+Year-to-Date Performance (Jan - Sep 2024)
+-----------------------------------------
+YTD Revenue: $11,800,000
+YTD Expenses: $8,950,000
+YTD Net Income: $2,137,500
+YTD Profit Margin: 18.1%
+
+Cash Flow Statement Summary
+---------------------------
+Operating Cash Flow: $485,000
+Investing Activities: -$125,000
+Financing Activities: -$50,000
+Net Cash Change: $310,000
+Ending Cash Balance: $2,850,000
+
+Profit Projections - Q4 2024 & FY 2025
+--------------------------------------
+Q4 2024 Projected Revenue: $4,800,000
+Q4 2024 Projected Expenses: $3,400,000
+Q4 2024 Projected Net Income: $1,050,000
+
+FY 2024 Projected Total Revenue: $16,600,000
+FY 2024 Projected Net Income: $3,187,500
+
+FY 2025 Projections:
+  - Revenue Growth Target: 25%
+  - Projected Revenue: $20,750,000
+  - Projected Net Income: $4,150,000
+  - Target Net Margin: 20%
+
+Key Financial Metrics
+---------------------
+Current Ratio: 2.8
+Quick Ratio: 2.3
+Debt-to-Equity: 0.15
+Return on Assets: 12%
+Return on Equity: 18%
+
+Financial Recommendations
+-------------------------
+1. Marketing spend to revenue ratio (19.5%) is healthy but could increase to 22-25% to accelerate growth
+2. Consider investing additional $200,000 in Q4 marketing for holiday season
+3. Personnel costs trending high - evaluate contractor vs. full-time mix
+4. Strong cash position allows for strategic investments in 2025
+5. Recommend setting aside $500,000 for potential acquisition opportunities
